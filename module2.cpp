@@ -58,8 +58,6 @@ private:
         return hours >= 0 && hours <= 23 && minutes >= 0 && minutes <= 59;
     }
 
-    // Stand-ins for the Module 1 time helpers (the integrated code calls
-    // these on the BST database object).
     int timeToMinutes(int time) const
     {
         int hours = time / 100;
@@ -127,10 +125,10 @@ private:
 
     bool saveQueue() const
     {
-        ofstream file("runway.txt");
+        ofstream file("priority_flights.txt");
         if (!file)
         {
-            cout << "Could not update runway.txt." << endl;
+            cout << "Could not update priority_flights.txt." << endl;
             return false;
         }
 
@@ -286,7 +284,7 @@ public:
                          >> flight.Status
                          >> flight.DelayMinutes))
             {
-                cout << "Skipped an invalid flight record in runway.txt." << endl;
+                cout << "Skipped an invalid flight record in priority_flights.txt." << endl;
                 continue;
             }
 
