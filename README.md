@@ -1,6 +1,6 @@
 # Flight Management System
 
-This is a Data Structures and Algorithms term project implemented in C++. It is organized into three separate program files. Each file has its own `main()` function, so compile and run one module at a time.
+This is a Data Structures term project implemented in C++. It is organized into three separate program files. Each file has its own `main()` function, so compile and run one module at a time.
 
 ## Project modules
 
