@@ -1,0 +1,19 @@
+201 Lahore Karachi PIA 930 1115 18000 Scheduled 1.75 0 100
+202 Karachi Islamabad Airblue 800 1000 22000 Scheduled 2.00 0 100
+203 Islamabad Lahore SereneAir 1015 1115 12000 Delayed 1.00 20 220
+204 Lahore Skardu PIA 1100 1215 24000 Scheduled 1.25 0 100
+205 Multan Karachi PIA 745 930 16000 Delayed 1.75 35 235
+206 Karachi Lahore AirSial 900 1045 19000 Delayed 1.75 10 210
+207 Lahore Multan Airblue 1000 1115 9000 Scheduled 1.25 0 100
+208 Multan Islamabad SereneAir 1200 1330 8000 Scheduled 1.50 0 100
+209 Lahore Islamabad PIA 1400 1530 35000 Scheduled 1.50 0 100
+210 Karachi Multan AirSial 1200 1330 7000 Scheduled 1.50 0 100
+211 Lahore Faisalabad PIA 1030 1145 12000 Scheduled 1.25 0 100
+212 Faisalabad Islamabad Airblue 1300 1415 10000 Scheduled 1.25 0 100
+213 Lahore Quetta SereneAir 900 1030 14000 Scheduled 1.50 0 100
+214 Quetta Islamabad PIA 1200 1330 10000 Scheduled 1.50 0 100
+215 Lahore Peshawar AirSial 830 1000 13000 Scheduled 1.50 0 100
+216 Peshawar Islamabad Airblue 1100 1145 11000 Scheduled 0.75 0 100
+217 Lahore Sialkot PIA 700 800 7000 Scheduled 1.00 0 100
+218 Sialkot Karachi SereneAir 900 1100 7000 Scheduled 2.00 0 100
+ 
