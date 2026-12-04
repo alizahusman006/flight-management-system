@@ -1,3 +1,0 @@
-200 khi isb 2300 450 600 1.17 2030 Scheduled 0 100
-50 lhr khi pia 1330 1515 1.75 4000 Scheduled 0 100
-100 lhr khi 0600 800 1000 2.00 600 Scheduled 0 100
